@@ -14,3 +14,6 @@ Bem vindo ao Wiki do PO UI!
 - [Como documentar?](https://github.com/po-ui/po-angular/blob/master/HOW_TO_DOCUMENT.md)
 - [StyleGuide de código](https://github.com/po-ui/po-angular/blob/master/STYLEGUIDE.md)
 
+## Outros
+- [Blog Medium](https://medium.com/totvsdevelopers)
+
