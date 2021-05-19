@@ -1,6 +1,17 @@
 Bem vindo ao Wiki do PO UI!
 
 ***
+## Versões Angular x PO UI
+
+As versões das bibliotecas do PO são homologadas com o Angular conforme a tabela abaixo, podendo funcionar com algumas versão mais antiga ou nova do Angular mas não há suporte e garantia deste funcionamento.
+
+|  ANGULAR  | PO UI |
+|---|---|
+| v11  | v4  |  
+| v10  | v3  |  
+| v9   | v2  |  
+| v8   | v1  |  
+
 
 ## Roadmap
 
