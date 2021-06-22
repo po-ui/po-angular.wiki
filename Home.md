@@ -1,5 +1,7 @@
 Bem vindo ao Wiki do PO UI!
 
+<iframe width="600" height="875" src="https://datastudio.google.com/embed/reporting/b724247a-23f1-4994-bf78-2ecf249dbdbc/page/HE75B" frameborder="0" style="border:0" allowfullscreen></iframe>
+
 ***
 ## Versões Angular x PO UI
 
