@@ -14,6 +14,7 @@ Além dos itens planejados realizamos correções e melhorias solicitadas pela c
 - [ ] Permitir uso de ícones externos nos componentes
 - [ ] Tabela com serviço de dados
 - [x] DatepickerRange com calendário
+- [x] Angular 12
 - [ ] Multiselect com serviço
 
 ## Q3
@@ -29,3 +30,4 @@ Além dos itens planejados realizamos correções e melhorias solicitadas pela c
 - [ ] Bundle (Avaliar quebrar em pacotes os componentes)
 - [ ] Scheduler (Novo componente)
 - [ ] Nova tela inicial do [Portal](https://po-ui.io)
+- [ ] Angular 13
