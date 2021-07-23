@@ -19,9 +19,8 @@ Além dos itens planejados realizamos correções e melhorias solicitadas pela c
 
 ## Q3
 - [ ] Customização via WebComponent
-- [ ] DateTimePicker (Novo componente)
-- [ ] TimePicker (Novo componente)
-- [ ] Slider (Novo componente)
+- [ ] Lookup com múltipla seleção (Novo comportamento)
+- [ ] Nova tela inicial do [Portal](https://po-ui.io)
 
 
 ## Q4
@@ -29,5 +28,4 @@ Além dos itens planejados realizamos correções e melhorias solicitadas pela c
 - [ ] Integração com StackBlitz nos exemplos
 - [ ] Bundle (Avaliar quebrar em pacotes os componentes)
 - [ ] Scheduler (Novo componente)
-- [ ] Nova tela inicial do [Portal](https://po-ui.io)
 - [ ] Angular 13
