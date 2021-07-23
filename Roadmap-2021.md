@@ -12,7 +12,7 @@ Além dos itens planejados realizamos correções e melhorias solicitadas pela c
 
 ## Q2
 - [ ] Permitir uso de ícones externos nos componentes
-- [ ] Tabela com serviço de dados
+- [x] Tabela com serviço de dados
 - [x] DatepickerRange com calendário
 - [x] Angular 12
 - [ ] Multiselect com serviço
