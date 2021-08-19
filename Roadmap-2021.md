@@ -11,11 +11,11 @@ Além dos itens planejados realizamos correções e melhorias solicitadas pela c
 - [x] Permitir envio de arquivo offline via [PoSync](https://po-ui.io/guides/sync-fundamentals#insert-http-command)
 
 ## Q2
-- [ ] Permitir uso de ícones externos nos componentes
+- [x] Permitir uso de ícones externos nos componentes
 - [x] Tabela com serviço de dados
 - [x] DatepickerRange com calendário
 - [x] Angular 12
-- [ ] Multiselect com serviço
+- [x] Multiselect com serviço
 
 ## Q3
 - [ ] Customização via WebComponent
