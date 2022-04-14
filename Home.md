@@ -16,6 +16,10 @@ As versões das bibliotecas do PO são homologadas com o Angular conforme a tabe
 | v9   | v2  |  
 | v8   | v1  |  
 
+## Roadmap
+
+- [Roadmap 2022](https://github.com/po-ui/po-angular/wiki/Roadmap-2022)
+
 ## Guias
 
 - [Contribuindo com PO UI](https://po-ui.io/guides/development-flow)
