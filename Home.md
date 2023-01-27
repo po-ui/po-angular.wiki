@@ -7,6 +7,7 @@ As versões das bibliotecas do PO são homologadas com o Angular conforme a tabe
 
 |  ANGULAR  | PO UI |
 |---|---|
+| v15  | v15  | 
 | v14  | v14  |  
 | v13  | v6  |  
 | v12  | v5  |  
