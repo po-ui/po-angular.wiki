@@ -28,5 +28,4 @@ As versões das bibliotecas do PO são homologadas com o Angular conforme a tabe
 
 ## Outros
 - [Blog Medium](https://medium.com/totvsdevelopers)
-- [Ações das pesquisas de satisfação e review](https://datastudio.google.com/reporting/b724247a-23f1-4994-bf78-2ecf249dbdbc) * _No momento apenas pessoas com domínio `@totvs` conseguem visualizá-lo._
 
